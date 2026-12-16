@@ -20,7 +20,7 @@ class Tkr < Formula
       sha256 "c9ff761ccc04efbb721dee11fb0f851dc37c7b8ad74cbaa6d6559101a8ffddcb"
     else
       url "https://github.com/devxdh/tokrim/releases/download/v0.6.0/tkr-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ee120b6fbb78e7e03768b5b55e1347b8ad74cbaa6d6559101a8ffddcb"
+      sha256 "ee120b6fbb78e7e03768b5b55e1347b8d5c2c6b695314e71522684343d0ce7e"
     end
   end
 
