@@ -1,5 +1,5 @@
 class Tkr < Formula
-  desc "CLI proxy that cuts up to 92% of token waste from Git, web, and API tools"
+  desc "Trim noisy gh CLI and curl/wget output for AI coding agents"
   homepage "https://github.com/devxdh/tokrim"
   version "0.6.0"
   license "MIT"
