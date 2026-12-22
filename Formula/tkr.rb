@@ -7,20 +7,20 @@ class Tkr < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/devxdh/tokrim/releases/download/v1.13.0/tkr-aarch64-apple-darwin.tar.gz"
-      sha256 "3b19172c23ae5868cf4c672c62f7f54d480dd8dc00449467d0afd1378082819d"
+      sha256 "44b01e70bd86506c33eb4240eb668197b600a3290fb8234acf1276ea59c9e5d1"
     else
       url "https://github.com/devxdh/tokrim/releases/download/v1.13.0/tkr-x86_64-apple-darwin.tar.gz"
-      sha256 "7595804946d516966a74e066b0ae7341e73341d8f77a97f5166bfb47f23cff75"
+      sha256 "f1b5ef720590150f43583bb976b230c26f47f1f238d4cf2a7173cba010948e29"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/devxdh/tokrim/releases/download/v1.13.0/tkr-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "154bd40d025f37c17b2719f253b050f1b900dede9aa6fa407d1a882d080acbd9"
+      sha256 "95968d506373ee10a7f633a15fdd8bb20aa53f25deb5c0f659f647d1440be3af"
     else
       url "https://github.com/devxdh/tokrim/releases/download/v1.13.0/tkr-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7fcfb805f160c4874605217a81e0cc576f7564f5a9e53250efc6fbed8b4116f3"
+      sha256 "0a0b61462c40d20da6c45daf24287aa682d4b046ed4efa68f4a5a8028ec05959"
     end
   end
 
