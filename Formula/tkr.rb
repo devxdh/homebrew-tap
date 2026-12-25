@@ -1,26 +1,26 @@
 class Tkr < Formula
   desc "Trim noisy gh CLI and curl/wget output for AI coding agents"
   homepage "https://github.com/devxdh/tokrim"
-  version "1.28.0"
+  version "1.29.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/devxdh/tokrim/releases/download/v1.28.0/tkr-aarch64-apple-darwin.tar.gz"
-      sha256 "a3c5d35026e4778205be1d676edfb4891d2c3a1a4db686e65ccda07623ab22ff"
+      url "https://github.com/devxdh/tokrim/releases/download/v1.29.0/tkr-aarch64-apple-darwin.tar.gz"
+      sha256 "5462bf8079bd85c4f77df9429e430b1b00e626f1cfaa28e4b0b82f2faf5ed45e"
     else
-      url "https://github.com/devxdh/tokrim/releases/download/v1.28.0/tkr-x86_64-apple-darwin.tar.gz"
-      sha256 "dd26ad2840d3dcb5566d77274023d2f9ecb8dddc119536163cf7b4d7d34c1dbb"
+      url "https://github.com/devxdh/tokrim/releases/download/v1.29.0/tkr-x86_64-apple-darwin.tar.gz"
+      sha256 "f54de7b55c44286d200b6a4ddc1351de7cfd6e3bc230f56d304fc15141a19130"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/devxdh/tokrim/releases/download/v1.28.0/tkr-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6648cc89c6a6544e5eef2000b67860f663a05227c93044ee7adaea7b0f3e4012"
+      url "https://github.com/devxdh/tokrim/releases/download/v1.29.0/tkr-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "01d3cf041d17098a79233af3ce7572687f6dc1e288f75712605f51cf85e86130"
     else
-      url "https://github.com/devxdh/tokrim/releases/download/v1.28.0/tkr-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f1e93fba690383e98e0b5921e525f5606d45ee690cd745642eeee00e7ebbd8f9"
+      url "https://github.com/devxdh/tokrim/releases/download/v1.29.0/tkr-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d9092e81ead1baa34184cb57c87dee18a77e4a2f5686f2735cf2107bf976d9a0"
     end
   end
 
